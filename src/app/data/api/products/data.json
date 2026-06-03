@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Moletom Never Stop Learning",
+      "slug": "moletom-never-stop-learning",
+      "price": 129.90,
+      "image": "/moletom-never-stop-learning.png",
+      "description": "Moletom confortável com capuz e bolso canguru. Estampa minimalista em silk screen com a frase clássica para devs que nunca param de aprender.",
+      "featured": true,
+      "variants": {
+        "sizes": ["P", "M", "G", "GG"]
+      }
+    },
+    {
+      "id": 2,
+      "title": "Camiseta Dowhile 2023",
+      "slug": "camiseta-dowhile-2023",
+      "price": 89.90,
+      "image": "/camiseta-dowhile-2023.png",
+      "description": "Camiseta oficial do evento DoWhile 2023. Tecido 100% algodão, modelagem street e estampa exclusiva de alta durabilidade.",
+      "featured": true,
+      "variants": {
+        "sizes": ["P", "M", "G", "GG"]
+      }
+    },
+    {
+      "id": 3,
+      "title": "Boné Rocketseat",
+      "slug": "bone-rocketseat",
+      "price": 59.90,
+      "image": "/bone-rocketseat.png",
+      "description": "Boné strapback preto com o logo da Rocketseat bordado na parte frontal. Ideal para te acompanhar no setup diário.",
+      "featured": false,
+      "variants": {
+        "sizes": ["Único"]
+      }
+    },
+    {
+      "id": 4,
+      "title": "Camiseta Java não é Javascript",
+      "slug": "camiseta-java-nao-e-javascript",
+      "price": 79.90,
+      "image": "/camiseta-java-nao-e-javascript.png",
+      "description": "Para deixar claro de uma vez por todas para todo mundo que passa pela sua mesa. Camiseta preta com escrita em alta definição.",
+      "featured": false,
+      "variants": {
+        "sizes": ["P", "M", "G"]
+      }
+    }
+  ]
+}
