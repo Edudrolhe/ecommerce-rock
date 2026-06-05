@@ -13,8 +13,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Store Ecommerce",
-  
+  title: {
+    template: "%s | Store Ecommerce",
+    default: "Store Ecommerce",
+  }, 
 };
 
 export default function RootLayout({
