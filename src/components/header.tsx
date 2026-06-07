@@ -1,6 +1,7 @@
-import { SearchIcon, ShoppingBag } from 'lucide-react'
+import { SearchIcon } from 'lucide-react'
 import Link from 'next/link'
 import Image from 'next/image'
+import { CartWidget } from './cart-widget'
 
 
 export default function Header() {
@@ -20,11 +21,8 @@ export default function Header() {
       </div>
 
       <div className="flex items-center gap-4">
-        <div>
-          <ShoppingBag className="h-4 w-4" />
-          <span className="text-sm">Cart (0)</span>
-        </div>
-
+        <CartWidget />
+       
         <div className="w-px h-4 bg-zinc-700"></div>
 
         <Link href="/" className="flex items-center gap-3 hover:underline">
