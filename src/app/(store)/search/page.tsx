@@ -9,7 +9,6 @@ export default async function Search() {
       </p>
 
       <div className="grid grid-cols-3 gap-6">
-        {/* ... */}
         <Link 
           href={`/products/moletom-never-stop-learning`} 
           className="group relative rounded-lg bg-zinc-900 overflow-hidden flex items-end justify-center"
