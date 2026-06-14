@@ -3,7 +3,7 @@ import Image from 'next/image'
 import { CartWidget } from './cart-widget'
 import SearchForm from './search-form'
 
- 
+
 export default function Header() {
   return (
     <div className="flex items-center justify-between">
@@ -13,12 +13,12 @@ export default function Header() {
         </Link>
 
         <SearchForm />
-
+        
       </div>
 
       <div className="flex items-center gap-4">
         <CartWidget />
-       
+
         <div className="w-px h-4 bg-zinc-700"></div>
 
         <Link href="/" className="flex items-center gap-3 hover:underline">
